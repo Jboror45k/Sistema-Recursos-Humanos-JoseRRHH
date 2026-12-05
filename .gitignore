@@ -1,0 +1,13 @@
+/build/
+/dist/
+/nbproject/private/
+*.class
+*.log
+*.war
+.env
+.env.*
+*.sql
+*.jks
+*.p12
+*.pem
+*.key
